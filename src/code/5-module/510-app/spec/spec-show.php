@@ -6039,3 +6039,18 @@ show(
     ),
   ),
 );
+
+show(
+  silly_job_title( 'Energy Maestro' ),
+  learning_the_art(
+    publication_date( '2026-12-01' ),
+    title( "Learning the Art of Electronics: Input impedance of RC filters" ),
+    youtube_video( 'fhUN09XbN2k' ),
+    blog_url( 'https://blog.jj5.net/blog/2026/12/01/learning-the-art-of-electronics-input-impedance-of-rc-filters-in-the-lab-with-jay-jay/' ),
+    patreon_url( 'https://www.patreon.com/posts/176878259' ),
+    tags(
+      'jjlab', 'Learning the Art of Electronics', 'Input Impedance',
+      'Highpass Filter', 'Lowpass Filter',
+    ),
+  ),
+);
