@@ -6054,3 +6054,18 @@ show(
     ),
   ),
 );
+
+show(
+  silly_job_title( 'Amp Alchemist' ),
+  learning_the_art(
+    publication_date( '2026-12-08' ),
+    title( "Learning the Art of Electronics: Output impedance of RC filters" ),
+    youtube_video( 'XOb_Hb94Ymc' ),
+    blog_url( 'https://blog.jj5.net/blog/2026/12/09/learning-the-art-of-electronics-output-impedance-of-rc-filters-in-the-lab-with-jay-jay/' ),
+    patreon_url( 'https://www.patreon.com/posts/177633677' ),
+    tags(
+      'jjlab', 'Learning the Art of Electronics', 'Output Impedance',
+      'Highpass Filter', 'Lowpass Filter',
+    ),
+  ),
+);
