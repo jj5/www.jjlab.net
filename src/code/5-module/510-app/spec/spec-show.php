@@ -6069,3 +6069,17 @@ show(
     ),
   ),
 );
+
+show(
+  silly_job_title( 'Current Curator' ),
+  unboxing(
+    publication_date( '2026-12-13' ),
+    title( 'Unboxing the Laptok KB1004 10.1 Inch Android Tablet' ),
+    youtube_video( '6zN6n7uhAuM' ),
+    blog_url( 'https://blog.jj5.net/blog/2026/12/13/unboxing-40-unboxing-the-laptok-kb1004-10-1-inch-android-tablet-in-the-lab-with-jay-jay/' ),
+    patreon_url( 'https://www.patreon.com/posts/178072261' ),
+    tags(
+      'jjlab', 'Laptok KB1004', 'Android Tablet', 'Unboxing',
+    ),
+  ),
+);
