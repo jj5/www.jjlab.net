@@ -5,16 +5,16 @@
 define( 'JJLAB_NAME', 'jjlab-0.3' );
 define( 'JJLAB_CODE', 'jjlab' );
 
-//define( 'JJLAB_VERSION', '0.3.2361' );
+//define( 'JJLAB_VERSION', '0.3.2363' );
 define( 'JJLAB_VERSION_MAJOR', 0 );
 define( 'JJLAB_VERSION_MINOR', 3 );
-define( 'JJLAB_VERSION_PATCH', 2361 );
+define( 'JJLAB_VERSION_PATCH', 2363 );
 
 define(
   'JJLAB_SVN_DATE',
-  '$Date: 2026-12-09 02:52:02 +1100 (Wed, 09 Dec 2026) $'
+  '$Date: 2026-12-13 12:05:55 +1100 (Sun, 13 Dec 2026) $'
 );
-define( 'JJLAB_SVN_REVISION', '$Revision: 4362033150799 $' );
+define( 'JJLAB_SVN_REVISION', '$Revision: 7514368449800 $' );
 define( 'JJLAB_SVN_AUTHOR', '$Author: jj5 $' );
 
-define( 'JJLAB_GIT_DATE', '2026-12-09 02:52:02 +1100 (Wed, 09 Dec 2026)' );
+define( 'JJLAB_GIT_DATE', '2026-12-13 12:05:55 +1100 (Sun, 13 Dec 2026)' );
