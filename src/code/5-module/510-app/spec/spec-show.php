@@ -6083,3 +6083,18 @@ show(
     ),
   ),
 );
+
+show(
+  silly_job_title( 'Electron Ambassador' ),
+  learning_the_art(
+    publication_date( '2026-12-22' ),
+    title( "Learning the Art of Electronics: Phase Shift of RC Filters" ),
+    youtube_video( 'F8lQ-m8iiC0' ),
+    blog_url( 'https://blog.jj5.net/blog/2026/12/22/learning-the-art-of-electronics-phase-shift-of-rc-filters-in-the-lab-with-jay-jay/' ),
+    patreon_url( 'https://www.patreon.com/posts/179019024' ),
+    tags(
+      'jjlab', 'Learning the Art of Electronics', 'Phase Shift',
+      'Highpass Filter', 'Lowpass Filter',
+    ),
+  ),
+);
