@@ -6098,3 +6098,19 @@ show(
     ),
   ),
 );
+
+show(
+  silly_job_title( 'Operation Manager' ),
+  mail_call(
+    publication_date( '2026-12-23' ),
+    title( 'ESP32, STM32, Epaper, Antenna, USB-C, Stereo Audtio, Preamp, Tone Board, and More!' ),
+    youtube_video( '4jiwRXKzYfo' ),
+    blog_url( 'https://blog.jj5.net/blog/2026/12/23/mail-call-67-esp32-stm32-epaper-antenna-usb-c-stereo-audtio-preamp-tone-board-and-more/' ),
+    patreon_url( 'https://www.patreon.com/posts/179114074' ),
+    tags(
+      'jjlab', 'AliExpress', 'Loot', 'Antenna', 'Epaper', 'Seeed Studio', 'ESP32S3', 'USB-C Cable', '3.5mm Stereo Audio',
+      'JST XH', 'JST PH', 'XH-M802 Tone Board', 'XH-A901 NE5532 Preamp', 'WeAct', 'STM32G4',
+      'MAX98357A Class D Audio Amplifier'
+    ),
+  ),
+);
